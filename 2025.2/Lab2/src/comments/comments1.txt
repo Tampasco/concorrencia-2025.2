@@ -1,0 +1,3 @@
+ Na minha visão uma solução serial para esse tipo de problema tem um custo de tempo muito alto, sendo polinomial, leva bastante tempo se tiverem muitas turmas/alunos,
+uma solução viavel seria uma abordagem concorrente onde as etapas de correção das provas fossem feitas de forma paralela ao mesmo tempo. Que diminuiria
+bastante nesse questão de custo de tempo.

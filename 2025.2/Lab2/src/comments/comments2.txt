@@ -1,0 +1,3 @@
+ Na etapa de desenvalvimento/evolução do processo concorrente, foi compartilhada um mesmo espaço da memoria para varias threads acessarem ao mesmo tempo,
+isso sim pode levar a condições corridas e possíveis incongruências nos resultados finais, porém nessa ocasião, eu utilizei uma array onde cada thread teria
+um espaço exclusivo para acessar e modificar, usando o class_id com indice do array, ou seja, não terá necessariamente uma modificção mal-feita.
